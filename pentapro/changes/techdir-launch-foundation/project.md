@@ -235,7 +235,7 @@ Initial scale is a single-node monolith. SQLite serializes writes: WAL allows co
 
 ## Interface and implementation conventions
 
-- **Languages:** Rust, TypeScript, Kotlin. Code, identifiers, comments and architecture artifacts in English; the README is PT-BR (`DEC-022`).
+- **Languages:** Rust, TypeScript, Kotlin. Code, identifiers, comments and architecture artifacts in English; the six root artifacts (`README.md`, `CONTRIBUTING.md`, `SECURITY.md`, `CODE_OF_CONDUCT.md`, `THIRD_PARTY_NOTICES.md`, `LICENSE`) are kept PT-BR per `DEC-022`.
 - **Rust:** `cargo fmt`, `clippy -- -D warnings`, `cargo nextest`, `cargo audit`, `cargo deny`, `cargo machete`; errors via `thiserror` internally and stable public envelopes; no `unwrap` on request paths; domain layers free of Axum/SQLx.
 - **TypeScript:** strict mode; ESLint (or Biome - pick one); Prettier only if needed; Server Components by default; no brand-scale colors; generated API types.
 - **Kotlin:** one primary linter (Detekt or ktlint), Gradle Kotlin DSL, version catalog, immutable UI state, no Context in ViewModels.

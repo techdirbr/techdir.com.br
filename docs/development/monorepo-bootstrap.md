@@ -64,7 +64,10 @@ The active change `pentapro/changes/techdir-launch-foundation/` remains consiste
 
 While creating the structure, I initially generated 60 empty planned-crate directories (one per crate name in the architecture taxonomy), each with a README. That directly violates the architecture bootstrap's rule: "Não criar dezenas de crates vazios" / "never fill the repo with empty crates/agents/workflows just to reproduce the ideal tree". The bootstrap is an evolutionary reference, not a creation checklist.
 
-Correction applied: all 60 empty planned-crate directories were removed. Each crate group now has a single README listing the planned crates as a roadmap (with responsibility and "Planned" status), plus its `AGENTS.md`. A crate is created only when a real consumer, test or domain boundary justifies it. No git history was affected (all changes are untracked). No README, AGENTS.md or specification file was deleted.
+Correction applied: all 60 empty planned-crate directories were removed. Each crate group now has a single README listing the planned crates as a roadmap (with responsibility and "Planned" status), plus its `AGENTS.md`. A crate is created only when a real consumer, test or domain boundary justifies it. No git history was affected (all changes were untracked at the time). No README, AGENTS.md or specification file was deleted.
+
+## Next sprint prerequisites
+
 1. Owner-approved user stories and entity/relationship model.
 2. Decisions for the blocking OPEN items in `pentapro/changes/techdir-launch-foundation/project.md`.
 3. First real client-safe crate with a consumer and tests (no speculative crate creation).
