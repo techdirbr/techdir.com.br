@@ -1,0 +1,7 @@
+{
+  "name": "@techdir/api-client-ts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Generated TypeScript API client. Do not hand-edit; regenerate from OpenAPI."
+}

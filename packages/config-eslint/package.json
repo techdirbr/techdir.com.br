@@ -1,0 +1,7 @@
+{
+  "name": "@techdir/config-eslint",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Shared ESLint configuration. ESLint-vs-Biome decision pending; do not add config until chosen."
+}

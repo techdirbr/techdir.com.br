@@ -1,0 +1,9 @@
+packages:
+  - "apps/web"
+  - "apps/browser-extension"
+  - "packages/api-client-ts"
+  - "packages/api-contracts"
+  - "packages/design-tokens"
+  - "packages/ui-web"
+  - "packages/config-typescript"
+  - "packages/config-eslint"

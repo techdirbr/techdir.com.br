@@ -1,0 +1,7 @@
+{
+  "name": "@techdir/api-contracts",
+  "version": "0.0.0",
+  "private": true,
+  "type": "module",
+  "description": "Published OpenAPI and event contract artifacts. Generated/published only; not a manual second source."
+}

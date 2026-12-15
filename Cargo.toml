@@ -1,0 +1,26 @@
+# TechDir Rust workspace.
+# Members are added only when a crate/app actually exists (see the architecture bootstrap, section 4.1/12.1).
+[workspace]
+resolver = "2"
+members = []
+default-members = []
+
+[workspace.package]
+edition = "2021"
+rust-version = "1.100.1"
+license = "MIT"
+repository = "https://github.com/techdirbr/techdir.com.br"
+publish = false
+
+[workspace.dependencies]
+# Shared dependencies are pinned here as crates are created.
+
+[workspace.lints.rust]
+unsafe_code = "warn"
+
+[profile.dev]
+debug = true
+
+[profile.release]
+lto = "thin"
+codegen-units = 1

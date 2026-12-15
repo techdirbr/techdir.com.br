@@ -1,0 +1,13 @@
+{
+  "name": "techdir-monorepo",
+  "private": true,
+  "version": "0.0.0",
+  "packageManager": "pnpm@10.0.0",
+  "engines": {
+    "node": ">=22",
+    "pnpm": ">=10"
+  },
+  "scripts": {
+    "check:structure": "node scripts/checks/validate-structure.mjs"
+  }
+}
