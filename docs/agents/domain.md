@@ -6,7 +6,7 @@ How the collection skills should consume this repo's domain documentation when e
 
 - **`pentapro/product/domain.md`** — the PRODUCT glossary. If it exists and is non-trivial, its terms are the project's vocabulary; use them as written, including their boundaries and examples.
 - **`pentapro/product/domain-<context>.md`** — per-context term files in multi-context (monorepo) layouts. Read the ones relevant to the area you're about to touch.
-- **`pentapro/project/decisions.md`** — accepted and proposed decisions with provenance. Read the records that touch the area you're about to work in.
+- **`pentapro/changes/techdir-launch-foundation/project.md`** — accepted and proposed decisions of the active change (canonical until consolidation). After consolidation, decisions move to `pentapro/project/decisions.md`. Read the records that touch the area you're about to work in.
 
 If none of these files exist, **proceed silently**. Don't flag their absence; don't suggest creating them upfront. The first `$penta-pro` pass creates the skeleton and fills the glossary lazily, when terms are actually resolved.
 

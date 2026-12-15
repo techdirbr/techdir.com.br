@@ -1,6 +1,6 @@
 # Contribuindo
 
-Obrigado por ajudar a construir o TechDir. Este repositório está em bootstrap; ainda não há aplicação executável.
+Obrigado por ajudar a construir o TechDir. Este repositório está em bootstrap; ainda não há aplicação executável. A contribuição externa ainda não está aberta: este guia vale para mantenedores e contribuidores autorizados.
 
 > Este artefato é mantido em português (pt-BR) por decisão do projeto (`DEC-022`). Os demais artefatos técnicos seguem em inglês.
 

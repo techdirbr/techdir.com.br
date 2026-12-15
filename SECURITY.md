@@ -6,7 +6,7 @@ O TechDir trata dados pessoais e profissionais. Por favor, não abra issue públ
 
 ## Como relatar
 
-Relate uma possível vulnerabilidade em particular ao mantenedor do TechDir (proprietário do repositório), incluindo:
+Relate uma possível vulnerabilidade em particular, sem abrir issue pública. Use o canal privado de vulnerabilidades do GitHub para este repositório (aba **Security** → **Advisories**), se disponível; caso contrário, contate o mantenedor do TechDir de forma privada. Inclua:
 
 - descrição e impacto;
 - componente afetado e revisão;

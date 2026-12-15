@@ -11,3 +11,5 @@ Nenhum código de terceiros foi vendorizado ainda. Quando dependências forem ad
 - nunca copie o texto de licença de uma dependência sem conferir os termos reais.
 
 As skills PentaPRO estão instaladas localmente em `.agents/skills/` como ferramentas de desenvolvimento; elas não fazem parte do produto TechDir.
+
+Para relatar vulnerabilidades, use o canal privado do GitHub (aba Security) indicado em `SECURITY.md` — nunca em issue pública.

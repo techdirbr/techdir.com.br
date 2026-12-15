@@ -10,7 +10,7 @@ Baseline: greenfield. No accepted PROJECT baseline exists; `pentapro/project/` h
 | ID | Milestone | Deliverables | Exit evidence |
 | --- | --- | --- | --- |
 | MS-0 | Specification and owner decisions | This five-pillar change reviewed; blocking decisions resolved or explicitly accepted | PROCESS gate G1 |
-| MS-1 | Monorepo bootstrap | Cargo/pnpm workspaces, toolchains, CI skeleton, minimal compiling apps (Web, API, Android, Desktop, extension, MCP), AGENTS.md | Builds and checks per platform |
+| MS-1 | Monorepo bootstrap | Cargo/pnpm workspaces, toolchains, CI skeleton, AGENTS.md (Stage A done). Stage B first slice: API skeleton + one client-safe crate with a real consumer + Web vertical journey. Android/Desktop/extension/MCP get compiling scaffolds only when a sprint assigns them a real consumer/use case. | Builds/checks for the slice platforms; others explicitly deferred |
 | MS-2 | Shared-Rust proof | One client-safe crate consumed natively, via WASM and via UniFFI; measured integration cost | `CHECK-P1`, benchmark record |
 | MS-3 | API and persistence | Axum health, SQLx/SQLite migrations, auth/session, OpenAPI, TS client, logs | Contract and persistence checks |
 | MS-4 | Vertical product journey | Profile lifecycle + public directory + privacy controls + company page/follow/interest + contact request | End-to-end staging demo |

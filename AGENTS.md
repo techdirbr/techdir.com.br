@@ -68,7 +68,7 @@ Discover commands from project documentation, manifests, wrappers, scripts and C
 
 | Operation | Actual command or procedure, directory, and prerequisites |
 | --- | --- |
-| Environment and dependency setup | Structure stage exists. Verify with `just bootstrap` (Rust 1.100.1 pinned, Node >=22, pnpm >=10 required; a global pnpm binary is not yet installed in the current environment) and `just check`. App dependencies are not installed because apps are not scaffolded yet. |
+| Environment and dependency setup | Structure stage exists. Inspect `just bootstrap` output (report-only: Rust 1.100.1 pinned, Node >=22, pnpm >=10 required; a global pnpm binary is not yet installed in the current environment — a missing tool is reported, not a pass) and run `just check`. App dependencies are not installed because apps are not scaffolded yet. |
 | Run or debug, if applicable | Pending (no runnable app yet) |
 | Formatting, analysis, and type checks | Configured, not yet executable as app gates: `rustfmt.toml`, `clippy.toml`, shared strict `tsconfig.base.json`. Run after the first scaffold exists. |
 | Focused behavior/regression checks | Pending (no tests yet) |

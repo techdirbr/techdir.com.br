@@ -150,7 +150,7 @@ just check
 
 ## 🤝 Contribuição
 
-Este é um projeto em fase inicial. As diretrizes de contribuição estão em [`CONTRIBUTING.md`](CONTRIBUTING.md); os registros de decisão ficam em [`pentapro/project/decisions.md`](pentapro/project/decisions.md) e a especificação ativa em [`pentapro/changes/techdir-launch-foundation/`](pentapro/changes/techdir-launch-foundation/). O fluxo de contribuição externa ainda não está aberto.
+Este é um projeto em fase inicial. As diretrizes de contribuição estão em [`CONTRIBUTING.md`](CONTRIBUTING.md); enquanto a especificação não for consolidada, as decisões vigentes vivem em [`pentapro/changes/techdir-launch-foundation/project.md`](pentapro/changes/techdir-launch-foundation/project.md) (a baseline em [`pentapro/project/decisions.md`](pentapro/project/decisions.md) continua scaffold pendente). O fluxo de contribuição externa ainda não está aberto.
 
 ## 💬 Comunidade e suporte
 

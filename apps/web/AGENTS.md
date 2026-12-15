@@ -2,7 +2,7 @@
 
 Status: planned folder; no Next.js code has been implemented yet.
 
-Planned stack: Next.js App Router + React + TypeScript (strict), Tailwind CSS, shadcn/ui + Radix UI, Zod, React Hook Form, TanStack Query for complex remote state, `next-intl` for six locales, Vitest + Playwright.
+Planned stack: Next.js App Router + React + TypeScript (strict), Tailwind CSS, shadcn/ui + Radix UI, Zod, React Hook Form, TanStack Query for complex remote state, `next-intl` for six locales, Vitest + Playwright. Library choices are proposals from the architecture bootstrap; lint/format strategy (ESLint vs Biome) remains pending per the root `AGENTS.md`.
 
 Rules:
 
